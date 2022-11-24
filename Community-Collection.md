@@ -39,8 +39,8 @@ function granulateFuzzify(amount, fuzziness, alpha) {
                 pixels[index+3] = round((pixels[index+3] + pixels[indexN+3])/2);
             }
         }
-        granulateChannels(amount, alpha);
     });
+    granulateChannels(amount, alpha);
 }
 ```
 
