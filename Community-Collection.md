@@ -27,7 +27,7 @@ Fuzzify and granulate by the given amount and fuzziness.
 function granulateFuzzify(amount, fuzziness, alpha) {
     amount = round(Number(amount));
     fuzziness = round(Number(fuzziness)) || 2;
-    alpha = Boolean(alpha) || false;
+    alpha = Boolean(alpha);
     const modN = (4 * width * pixelDensity()) + (4 * fuzziness);
     tinkerPixels((index) => {
         const indexN = index + modN;
