@@ -1,6 +1,6 @@
 The Community Collection is a collection of OpenSource custom pixel-manipulation functions by the community for the community that you can use in conjunction with `tinkerPixels`. Below you can find all submitted and accepted custom functions.
 
-To submit your own custom function, create a new discussion in the [Community Collection](https://github.com/meezwhite/p5.grain/discussions/categories/community-collection) category.
+To submit your own custom function, create a new discussion in [Discussions > Community Collection](https://github.com/meezwhite/p5.grain/discussions/categories/community-collection).
 
 Please make sure to give proper attribution to creators when using their custom functions. 💞
 
