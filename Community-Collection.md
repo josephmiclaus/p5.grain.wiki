@@ -1,8 +1,8 @@
-The Community Collection is a collection of OpenSource custom granulate functions by the community for the community that can be be used in conjunction with `tinkerPixels`. Below you can find all submitted and accepted custom granulate functions.
+The Community Collection is a collection of OpenSource custom functions by the community for the community that you can use in conjunction with `tinkerPixels`. Below you can find all submitted and accepted custom functions.
 
-To submit your own custom granulate function, create a new discussion in the [Community Collection](https://github.com/meezwhite/p5.grain/discussions/categories/community-collection) category.
+To submit your own custom function, create a new discussion in the [Community Collection](https://github.com/meezwhite/p5.grain/discussions/categories/community-collection) category.
 
-Please make sure to always give proper attribution to creators when using their custom granulate functions. 💞
+Please make sure to give proper attribution to creators when using their custom functions. 💞
 
 ---
 
