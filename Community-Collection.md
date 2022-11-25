@@ -51,4 +51,6 @@ granulateFuzzify(42);
 // granulateFuzzify(42, 2, false);
 ```
 
+**Example:** https://editor.p5js.org/meezwhite/sketches/lpCWwo3em
+
 ---
