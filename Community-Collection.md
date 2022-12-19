@@ -29,14 +29,14 @@ function granulateFuzzify(amount, fuzziness, alpha) {
     fuzziness = round(Number(fuzziness)) || 2;
     alpha = Boolean(alpha);
     const modN = (4 * width * pixelDensity()) + (4 * fuzziness);
-    tinkerPixels((index) => {
-        const indexN = index + modN;
-        if (pixels[indexN]) {
-            pixels[index] = round((pixels[index] + pixels[indexN])/2);
-            pixels[index+1] = round((pixels[index+1] + pixels[indexN+1])/2);
-            pixels[index+2] = round((pixels[index+2] + pixels[indexN+2])/2);
+    tinkerPixels((i) => {
+        const iN = i + modN;
+        if (pixels[iN]) {
+            pixels[i] = round((pixels[i] + pixels[iN])/2);
+            pixels[i+1] = round((pixels[i+1] + pixels[iN+1])/2);
+            pixels[i+2] = round((pixels[i+2] + pixels[iN+2])/2);
             if (alpha) {
-                pixels[index+3] = round((pixels[index+3] + pixels[indexN+3])/2);
+                pixels[i+3] = round((pixels[i+3] + pixels[iN+3])/2);
             }
         }
     });
